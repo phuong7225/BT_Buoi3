@@ -1,0 +1,10 @@
+D:\App\source\repos\Week2_Form\bin\Debug\Week2_Form.exe.config
+D:\App\source\repos\Week2_Form\bin\Debug\Week2_Form.exe
+D:\App\source\repos\Week2_Form\bin\Debug\Week2_Form.pdb
+D:\App\source\repos\Week2_Form\obj\Debug\Week2_Form.csproj.AssemblyReference.cache
+D:\App\source\repos\Week2_Form\obj\Debug\Week2_Form.Form1.resources
+D:\App\source\repos\Week2_Form\obj\Debug\Week2_Form.Properties.Resources.resources
+D:\App\source\repos\Week2_Form\obj\Debug\Week2_Form.csproj.GenerateResource.cache
+D:\App\source\repos\Week2_Form\obj\Debug\Week2_Form.csproj.CoreCompileInputs.cache
+D:\App\source\repos\Week2_Form\obj\Debug\Week2_Form.exe
+D:\App\source\repos\Week2_Form\obj\Debug\Week2_Form.pdb
